@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\21844\\Desktop\\c-code\\3-26\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CBA61700-E1BA-4BFA-8F18-F5033E1C7C4A}|3-26\\3-26.vcxproj|C:\\Users\\21844\\Desktop\\c-code\\3-26\\3-26\\test1.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{CBA61700-E1BA-4BFA-8F18-F5033E1C7C4A}|3-26\\3-26.vcxproj|solutionrelative:3-26\\test1.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "test1.c",
+              "DocumentMoniker": "C:\\Users\\21844\\Desktop\\c-code\\3-26\\3-26\\test1.c",
+              "RelativeDocumentMoniker": "3-26\\test1.c",
+              "ToolTip": "C:\\Users\\21844\\Desktop\\c-code\\3-26\\3-26\\test1.c",
+              "RelativeToolTip": "3-26\\test1.c",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAADMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-03-26T06:54:49.609Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
