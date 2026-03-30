@@ -1,23 +1,12 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\21844\\Desktop\\2026\\3-22\\",
+  "WorkspaceRootPath": "C:\\Users\\21844\\Desktop\\\u65B0\u5EFA\u6587\u4EF6\u5939 (2)\\3-22\\",
   "Documents": [],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": [
-        {
-          "DockedWidth": 200,
-          "SelectedChildIndex": -1,
-          "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
-            }
-          ]
-        }
-      ]
+      "DocumentGroups": []
     }
   ]
 }

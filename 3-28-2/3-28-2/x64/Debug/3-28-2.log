@@ -1,0 +1,6 @@
+﻿  add.c
+  test1.c
+  正在生成代码...
+C:\Users\21844\Desktop\新建文件夹 (2)\3-28-2\3-28-2\test1.c(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+test1.obj : error LNK2001: 无法解析的外部符号 g_val
+C:\Users\21844\Desktop\新建文件夹 (2)\3-28-2\x64\Debug\3-28-2.exe : fatal error LNK1120: 1 个无法解析的外部命令

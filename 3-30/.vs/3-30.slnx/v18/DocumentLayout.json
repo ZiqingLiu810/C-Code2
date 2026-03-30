@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\21844\\Desktop\\\u65B0\u5EFA\u6587\u4EF6\u5939 (2)\\3-30\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEC2552-9172-4246-BF76-7773DC50F09A}|3-30\\3-30.vcxproj|C:\\Users\\21844\\Desktop\\\u65B0\u5EFA\u6587\u4EF6\u5939 (2)\\3-30\\3-30\\test1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8CEC2552-9172-4246-BF76-7773DC50F09A}|3-30\\3-30.vcxproj|solutionrelative:3-30\\test1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "test1.cpp",
+              "DocumentMoniker": "C:\\Users\\21844\\Desktop\\\u65B0\u5EFA\u6587\u4EF6\u5939 (2)\\3-30\\3-30\\test1.cpp",
+              "RelativeDocumentMoniker": "3-30\\test1.cpp",
+              "ToolTip": "C:\\Users\\21844\\Desktop\\\u65B0\u5EFA\u6587\u4EF6\u5939 (2)\\3-30\\3-30\\test1.cpp",
+              "RelativeToolTip": "3-30\\test1.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-30T13:05:06.577Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
