@@ -1,0 +1,4 @@
+﻿C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets(551,5): warning MSB8028: 中间目录(x64\Debug\)包含从另一个项目(3-31.vcxproj)共享的文件。   这会导致错误的清除和重新生成行为。
+  test1.c
+C:\Users\21844\Desktop\新建文件夹 (2)\3-31\3-31\test1.c(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  3-31.vcxproj -> C:\Users\21844\Desktop\新建文件夹 (2)\3-31\x64\Debug\4-2.exe
